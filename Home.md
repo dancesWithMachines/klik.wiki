@@ -1,8 +1,8 @@
 # Introduction
-![Klik logo](https://raw.githubusercontent.com/dancesWithMachines/dancesWithMachines.github.io/main/assets/klik/klik_logo.png) is a modular, open source, assistant-controlled physical button clicker.
+![Klik logo](./klik_logo.png) is a modular, open source, assistant-controlled physical button clicker.
 The project is based on Raspberry Pi-Pico W, and utilizes [Adafruit IO](https://io.adafruit.com/) API and [IFTTT](https://ifttt.com/explore) for integration with assistants. Source code is written in C.
 
-![Klik](https://raw.githubusercontent.com/dancesWithMachines/dancesWithMachines.github.io/main/assets/klik/klik_uncolored.png)
+![Klik](./klik_uncolored.png)
 
 ## Usage
 The basic idea for Klik is to be attached to some kind of device (electric or analog) and physically control it. Klik is equipped with servo, that with use of swing-arm, can click, un-click or tap the buttons (currently single servo is supported).
